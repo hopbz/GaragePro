@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "smoke:test": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}

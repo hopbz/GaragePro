@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\DELL\\\\Downloads\\\\garage\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "PowerShell(tree \"C:\\\\Users\\\\DELL\\\\Downloads\\\\garage\" -L 3 -I \"node_modules|dist|target\" 2>$null)",
+      "PowerShell(head -100)"
+    ]
+  }
+}
